@@ -1,0 +1,47 @@
+body {
+    margin: 40px 0;
+    overflow-x: hidden; /*при любом раскладе убираем горизонтальный скролл*/
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.swiper {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    padding-bottom: 40px;
+}
+
+.swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper img {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    display: block;
+}
+
+/*стрелки*/
+.swiper-button-next:after,
+.swiper-button-prev:after {
+    color:darkorchid;
+}
+
+
+/*активная точка*/
+.swiper-pagination-bullet-active {
+    background:darkorchid;
+}
+
+
+/*неактивная точка*/
+.swiper-pagination-bullet {
+    background:darkorchid;
+}
